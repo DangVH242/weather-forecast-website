@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Weather</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top">
+
+        <div class="location">
+            <h1>Hà Nội, Vietnam</h1>
+            <p id="time"></p>
+        </div>
+
+        <div class="current">
+
+            <i id="mainIcon" class="wi" style="font-size:70px"></i>
+
+            <div class="temp">
+                <span id="temperature"></span>°C
+            </div>
+
+            <div class="details">
+
+                <p>Precipitation: <span id="precip"></span>%</p>
+                <p>Humidity: <span id="humidity"></span>%</p>
+                <p>Wind: <span id="wind"></span> km/h</p>
+                <p>UV Index: <span id="uv"></span></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="tabs">
+
+        <button class="tab active" data-tab="temp">
+            <i class="wi wi-thermometer"></i> Temperature
+        </button>
+
+        <button class="tab" data-tab="precip">
+            <i class="wi wi-raindrops"></i> Precipitation
+        </button>
+
+        <button class="tab" data-tab="wind">
+            <i class="wi wi-strong-wind"></i> Wind
+        </button>
+
+        <button class="tab" data-tab="air">
+            <i class="wi wi-smog"></i> Air Quality
+        </button>
+
+        <button class="tab" data-tab="uv">
+            <i class="wi wi-day-sunny"></i> UV Index
+        </button>
+
+        <button class="tab" data-tab="sun">
+            <i class="wi wi-sunrise"></i> Sunrise & Sunset
+        </button>
+
+    </div>
+
+    <div id="hourly" class="hourly"></div>
+
+    <div id="week" class="week"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
